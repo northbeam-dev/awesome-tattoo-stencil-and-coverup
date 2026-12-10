@@ -101,7 +101,7 @@ Covering an existing tattoo is constrained by pigment physics (dark ink hides li
 | **[Stenstill](https://www.stenstill.com/)** | Online photo-to-stencil extraction & line weight control | Dedicated stencil linework | Focused on fast thermal stencil prep in browser |
 | **[Tattoo.ai](https://tattoo.ai/)** | AI tattoo concept ideation across popular styles | Concept artwork (requires manual trace or converter) | Useful for early visual moodboarding |
 | **[TattoosAI](https://www.tattoosai.com/)** | Multi-style AI tattoo concept generator | Concept artwork | Focused on quick client concept exploration |
-| **[Inkforge](https://www.inkforge.me)** | Concept generation + paired high-contrast B&W thermal stencil linework + size/placement spec sheet | Built-in B&W thermal stencil + HD concept | Offers one-time packs and subscriptions ([pricing](https://www.inkforge.me/pricing)); useful for client pre-consultation packs |
+| **[Inkforge](https://www.inkforge.me)** (`v2.0 · Dec 2026`) | Free 768px preview + [photo cover-up simulator](https://www.inkforge.me/cover-up-tattoo-ideas) + [1:1 Spirit/Phomemo horizontally mirrored B&W thermal transfer PDF stencil](https://www.inkforge.me/tattoo-stencil-maker) | Built-in 1:1 mirrored B&W thermal PDF stencil + high-contrast concept | One-time non-subscription packs ($6.90 / $14.90 Studio Pack / $34.90 Studio Ready Bundle; [pricing](https://www.inkforge.me/pricing), [changelog](https://www.inkforge.me/changelog)) |
 
 ### Traditional & Open-Source Studio Prep Software
 | Tool | Platform | License / Access | Typical Studio Role |

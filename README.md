@@ -97,7 +97,7 @@ Covering an existing tattoo is constrained by pigment physics (dark ink hides li
 ### Specialized Tattoo Stencil & AI Concept Tools
 | Tool | Primary Focus | Thermal Stencil Output | Notes |
 | :--- | :--- | :--- | :--- |
-| **[Stencil AI](https://stencilai.com/)** | Converting photos & finished artwork into printable tattoo stencils | Dedicated B&W line extraction | Purpose-built for artists converting existing client references |
+| **[Stencil AI](https://stencilai.app/)** | Converting photos & finished artwork into printable tattoo stencils | Dedicated B&W line extraction | Purpose-built for artists converting existing client references |
 | **[Stenstill](https://www.stenstill.com/)** | Online photo-to-stencil extraction & line weight control | Dedicated stencil linework | Focused on fast thermal stencil prep in browser |
 | **[Tattoo.ai](https://tattoo.ai/)** | AI tattoo concept ideation across popular styles | Concept artwork (requires manual trace or converter) | Useful for early visual moodboarding |
 | **[TattoosAI](https://www.tattoosai.com/)** | Multi-style AI tattoo concept generator | Concept artwork | Focused on quick client concept exploration |
